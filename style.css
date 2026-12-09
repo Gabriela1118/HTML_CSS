@@ -1,1 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5ed;
+    color: #333;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #294b3c;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #d9c58c;
+}
+
+/* INÍCIO */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 50px 10%;
+    gap: 40px;
+}
+
+.inicio-texto {
+    max-width: 450px;
+}
+
+.inicio h2 {
+    color: #294b3c;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.inicio p {
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.inicio img {
+    width: 280px;
+    max-height: 380px;
+    object-fit: contain;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #294b3c;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.botao:hover {
+    background-color: #52745e;
+}
+
+/* HISTÓRIA E PERSONAGENS */
+
+section:not(.inicio) {
+    padding: 45px 10%;
+}
+
+section h2 {
+    color: #294b3c;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#historia p {
+    max-width: 750px;
+    margin: auto;
+    text-align: center;
+    line-height: 1.8;
+}
+
+/* CARDS */
+
+.personagens {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.card h3 {
+    color: #294b3c;
+    margin: 15px 0 10px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #294b3c;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 13px;
+}
+
+/* CELULAR */
+
+@media (max-width: 650px) {
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 40px 7%;
+    }
+
+    .inicio img {
+        width: 230px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section:not(.inicio) {
+        padding: 35px 7%;
+    }
+
+}
